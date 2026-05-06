@@ -1,0 +1,88 @@
+/*Introdução ao CSS
+O CSS precisa seguir uma regra simples, um seletor/identificador HTML
+seguida de um chave {} mais uma propriedade e um valor.
+Sintaxe:
+seletor {
+    propriedade: valor;
+    outra propriedade: outro valor;
+}
+omponentes da sintaxe:
+Seletor: indica qual elemento HTML será estilizado.
+Propriedade: é o atributo que deseja alterar, como cor, tamanho, etc.
+Bloco de declaração {} : delimitar as regras aplicadas ao seletor.
+Valor: é a definição para a propriedade.
+*/
+
+header {
+    text-align: center;
+    background-color: rgb(217, 18, 18);
+    width: 100%;
+    height: 200px;
+    padding: 20px;
+    margin: auto;
+}
+
+header h1 {
+    color: white;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header p {
+    color: white;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px 10px;
+}
+
+main {
+    text-align: center;
+    background-color: rgb(190,190,190);
+    width: 100%;
+    height: 400px;
+}
+body {
+    background-color: rgb(190, 190, 190);
+}
+a.nav-link {
+    color: black;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px 10px;
+    text-decoration: none;
+    align-items: center;
+}
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 50%;
+}
+table, th, td {
+    border: 1px solid black;
+}
+h2.escola-info {
+    text-align: center;
+    color: black;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p.escola-info {
+    text-align: center;
+    color: black;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px 10px;
+    width: 50%;
+    text-align: center;
+    margin: auto;
+}
+
+hr {
+    color: black;
+    height: 5px;
+}
+img {
+    width: auto;
+    height: 300px;
+    border-radius: 15px;
+}
